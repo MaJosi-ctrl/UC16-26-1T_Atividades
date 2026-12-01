@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+.container {
+    font-family: 'Roboto', Arial, sans-serif;
+    /* essa propriedade vao sempre no container que tiver outros elementos dentro dele*/
+    display: flex;
+    /* Para alinhar os filhos na horizontal, usamos justify-content;*/
+    justify-content: space-between;
+    /* Para alinhar os filhos na vertical, usamos align-items;*/
+    align-items: center;
+    background-color: #f7f7f7;
+    height: 200px;
+    padding: 0px 50px;
+}
+
+.logo {
+    width: 130px;
+}
+
+a {
+    color: rgb(90, 90, 90);
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: 400;
+}
+
+.button {
+    background-color: #ea1d2c;
+    color: white;
+    font-family: 'Roboto', Arial, sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    padding: 20px 44px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
+.container-links {
+    display: flex;
+    align-items: center;
+    gap: 55px; /*Gap significa 'vão' em inglês */
+}
+
+.criar-conta {
+    color: #ea1d2c;
+    font-weight: 500;
+    margin-right: 55px;
+}
+
+.anuncio {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    max-width: 1300px;
+    margin: 40px auto;
+    padding: 30px 40px;
+}
+
+.anuncio-texto {
+    flex: 1;
+    font-family: 'Roboto', Arial, sans-serif;
+}
+
+.anuncio-texto h1 {
+    color: #ea1d2c;
+    font-size: 50px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.anuncio-texto p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.btn-comprar {
+    background-color: #ea1d2c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 25px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.anuncio-imagem {
+    flex: 1;
+    height: 300px;
+}
+
+.anuncio-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
