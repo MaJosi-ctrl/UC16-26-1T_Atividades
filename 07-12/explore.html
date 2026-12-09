@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explorar | ArtSpace</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="explore-page">
+
+    <header class="explore-header">
+        <a href="feed.html" class="logo">ArtSpace<span>.</span></a>
+
+        <nav>
+            <a href="feed.html">Início</a>
+            <a href="explore.html" class="active">Explorar</a>
+            <a href="portfolio.html">Portfólio</a>
+        </nav>
+
+        <a href="index.html" class="logout-link">Sair</a>
+    </header>
+
+    <main class="explore-container">
+
+        <section class="explore-intro">
+            <span class="section-label">DESCUBRA NOVAS IDEIAS</span>
+            <h1>Explore o universo da arte.</h1>
+            <p>
+                Encontre artistas, descubra novos estilos e participe
+                de comunidades que compartilham os mesmos interesses.
+            </p>
+
+            <div class="explore-search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Busque artistas, estilos ou hashtags...">
+            </div>
+        </section>
+
+        <section class="explore-section">
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">ENCONTRE SUA COMUNIDADE</span>
+                    <h2>Explore por categorias</h2>
+                </div>
+            </div>
+
+            <div class="category-grid">
+
+                <a href="#digital-art" class="category-card digital">
+                    <i class="fa-solid fa-pen-nib"></i>
+                    <h3>Digital Art</h3>
+                    <p>Ilustrações e pinturas digitais</p>
+                </a>
+
+                <a href="#traditional-art" class="category-card traditional">
+                    <i class="fa-solid fa-palette"></i>
+                    <h3>Traditional Art</h3>
+                    <p>Desenhos, pinturas e aquarelas</p>
+                </a>
+
+                <a href="#fanart" class="category-card fanart">
+                    <i class="fa-solid fa-star"></i>
+                    <h3>Fanart</h3>
+                    <p>Arte inspirada em personagens</p>
+                </a>
+
+                <a href="#original-characters" class="category-card original">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    <h3>Original Characters</h3>
+                    <p>Personagens e universos autorais</p>
+                </a>
+
+            </div>
+        </section>
+
+        <section class="explore-section">
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">O QUE ESTÁ EM ALTA</span>
+                    <h2>Hashtags populares</h2>
+                </div>
+            </div>
+
+            <div class="hashtag-list">
+                <a href="#digital-art">#DigitalArt <span>Arte digital</span></a>
+                <a href="#fanart">#OnePiece <span>Fandom</span></a>
+                <a href="#original-characters">#OriginalCharacter <span>Personagens</span></a>
+                <a href="#traditional-art">#Sketchbook <span>Esboços</span></a>
+                <a href="#fanart">#AnimeArt <span>Ilustração</span></a>
+                <a href="#digital-art">#CharacterDesign <span>Design</span></a>
+            </div>
+        </section>
+
+        <section class="explore-section">
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">INSPIRAÇÃO PARA VOCÊ</span>
+                    <h2>Comunidades em destaque</h2>
+                </div>
+            </div>
+
+            <div class="community-grid">
+
+                <article class="community-card" id="digital-art">
+                    <div class="community-icon">
+                        <i class="fa-solid fa-tablet-screen-button"></i>
+                    </div>
+                    <div>
+                        <h3>Digital Art Club</h3>
+                        <p>Um espaço para compartilhar ilustrações digitais, técnicas e processos criativos.</p>
+                        <span>#DigitalArt · #Illustration</span>
+                    </div>
+                </article>
+
+                <article class="community-card" id="traditional-art">
+                    <div class="community-icon">
+                        <i class="fa-solid fa-pencil"></i>
+                    </div>
+                    <div>
+                        <h3>Sketchbook Society</h3>
+                        <p>Compartilhe esboços, estudos, pinturas e desenhos feitos à mão.</p>
+                        <span>#Sketchbook · #TraditionalArt</span>
+                    </div>
+                </article>
+
+                <article class="community-card" id="fanart">
+                    <div class="community-icon">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <div>
+                        <h3>Fandom Artists</h3>
+                        <p>Conheça artistas que criam fanarts dos seus universos favoritos.</p>
+                        <span>#Fanart · #AnimeArt</span>
+                    </div>
+                </article>
+
+                <article class="community-card" id="original-characters">
+                    <div class="community-icon">
+                        <i class="fa-solid fa-lightbulb"></i>
+                    </div>
+                    <div>
+                        <h3>OC Universe</h3>
+                        <p>Mostre seus personagens originais, histórias e universos criativos.</p>
+                        <span>#OriginalCharacter · #CharacterDesign</span>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <footer class="explore-footer">
+            <a href="feed.html">Voltar ao feed</a>
+            <p>ArtSpace © 2026 — Where creativity finds its place.</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>

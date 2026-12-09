@@ -1,0 +1,526 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ArtSpace | Community</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Ícones -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body class="feed-page">
+
+    <div class="feed-layout">
+
+        <!-- MENU LATERAL -->
+
+        <aside class="sidebar">
+
+            <a href="feed.html" class="sidebar-logo">
+                ArtSpace<span>.</span>
+            </a>
+
+            <p class="menu-label">MENU</p>
+
+            <nav class="main-menu">
+
+                <a href="feed.html" class="menu-item active">
+                    <i class="fa-solid fa-house"></i>
+                    Início
+                </a>
+
+                <a href="explore.html" class="menu-item">
+                    <i class="fa-solid fa-compass"></i>
+                    Explorar
+                </a>
+
+                <a href="explore.html#hashtag-list" class="menu-item">
+                    <i class="fa-solid fa-hashtag"></i>
+                    Tags e Fandoms
+                </a>
+
+                <a href="explore.html#communities" class="menu-item">
+                    <i class="fa-solid fa-users"></i>
+                    Comunidades
+                </a>
+
+                <a href="portfolio.html" class="menu-item">
+                    <i class="fa-solid fa-images"></i>
+                    Portfólio
+                </a>
+
+            </nav>
+
+            <p class="menu-label">SUA CONTA</p>
+
+            <div class="sidebar-profile">
+
+                <div class="profile-avatar">
+                    A
+                </div>
+
+                <div class="profile-info">
+                    <strong>Alex Morgan</strong>
+                    <span>@alexdraws</span>
+                </div>
+
+            </div>
+
+            <a href="index.html" class="logout-link">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Sair
+            </a>
+
+            <div class="sidebar-footer">
+                Made for artists, by art lovers.
+            </div>
+
+        </aside>
+
+
+        <!-- CONTEÚDO PRINCIPAL -->
+
+        <main class="feed-main">
+
+            <header class="feed-header">
+
+                <div>
+                    <span class="header-subtitle">
+                        QUARTA-FEIRA, 09 DE DEZEMBRO
+                    </span>
+
+                    <h1>Explore your creativity.</h1>
+                </div>
+
+                <div class="header-actions">
+
+                    <a href="explore.html" class="header-icon"
+                    aria-label="Explorar tags">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </a>
+
+                    <a href="#artists" class="header-icon"
+                    aria-label="Artistas">
+                        <i class="fa-regular fa-bell"></i>
+                    </a>
+
+                </div>
+
+            </header>
+
+
+            <!-- CAMPO DE PUBLICAÇÃO -->
+
+            <section class="create-post">
+
+                <div class="post-user-avatar">
+                    A
+                </div>
+
+                <div class="create-post-content">
+
+                    <label for="post-text">
+                        Compartilhe algo com a comunidade...
+                    </label>
+
+                    <textarea
+                        id="post-text"
+                        placeholder="O que você está criando hoje?"
+                        rows="2">
+                    </textarea>
+
+                    <div class="create-post-footer">
+
+                        <div class="post-options">
+
+                            <span>
+                                <i class="fa-regular fa-image"></i>
+                                Imagem
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-hashtag"></i>
+                                Tags
+                            </span>
+
+                        </div>
+
+                        <button type="button" class="publish-button">
+                            Publicar
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- FILTROS -->
+
+            <section class="feed-filters" id="explore">
+
+                <a href="#" class="filter active">Para você</a>
+                <a href="explore.html#digital-art" class="filter">Digital Art</a>
+                <a href="explore.html#fanart" class="filter">Fanart</a>
+                <a href="explore.html#traditional-art" class="filter">Traditional Art</a>
+                <a href="explore.html#original-characters" class="filter">Original Characters</a>
+
+            </section>
+
+
+            <!-- PUBLICAÇÃO 1 -->
+
+            <article class="post-card">
+
+                <div class="post-header">
+
+                    <div class="artist-avatar avatar-one">
+                        M
+                    </div>
+
+                    <div class="post-author">
+                        <strong>Marina Costa</strong>
+                        <span>@maridraws · há 2 horas</span>
+                    </div>
+
+                    <button class="more-button"
+                    aria-label="Mais opções">
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </button>
+
+                </div>
+
+                <p class="post-description">
+                    Finalmente terminei essa ilustração!
+                    Passei bastante tempo trabalhando nas cores
+                    e nos pequenos detalhes. Espero que gostem!
+                </p>
+
+                <img
+                    src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=900"
+                    alt="Obra de arte em uma galeria"
+                    class="post-image">
+
+                <div class="post-tags">
+                    <a href="explore.html#digital-art">#DigitalArt</a>
+                    <a href="explore.html#digital-art">#Illustration</a>
+                    <a href="explore.html#original-characters">#OriginalArt</a>
+                </div>
+
+                <div class="post-actions">
+
+                    <button type="button">
+                        <i class="fa-regular fa-heart"></i>
+                        Curtir
+                    </button>
+
+                    <button type="button">
+                        <i class="fa-regular fa-comment"></i>
+                        Comentar
+                    </button>
+
+                    <button type="button">
+                        <i class="fa-solid fa-share"></i>
+                        Compartilhar
+                    </button>
+
+                </div>
+
+                <div class="post-status">
+                    <i class="fa-solid fa-circle-check"></i>
+                    Conteúdo autoral declarado pelo artista.
+                </div>
+
+            </article>
+
+
+            <!-- PUBLICAÇÃO 2 -->
+
+            <article class="post-card">
+
+                <div class="post-header">
+
+                    <div class="artist-avatar avatar-two">
+                        L
+                    </div>
+
+                    <div class="post-author">
+                        <strong>Lucas Ferreira</strong>
+                        <span>@lucas.arts · há 5 horas</span>
+                    </div>
+
+                    <button class="more-button"
+                    aria-label="Mais opções">
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </button>
+
+                </div>
+
+                <p class="post-description">
+                    Um pequeno estudo de personagem que estou
+                    desenvolvendo para meu próximo projeto.
+                </p>
+
+                <img
+                    src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=900"
+                    alt="Materiais e estudos artísticos"
+                    class="post-image">
+
+                <div class="post-tags">
+                    <a href="explore.html#original-characters">#CharacterDesign</a>
+                    <a href="explore.html#traditional-art">#Sketch</a>
+                    <a href="explore.html#traditional-art">#ArtStudy</a>
+                </div>
+
+                <div class="post-actions">
+
+                    <button type="button">
+                        <i class="fa-regular fa-heart"></i>
+                        Curtir
+                    </button>
+
+                    <button type="button">
+                        <i class="fa-regular fa-comment"></i>
+                        Comentar
+                    </button>
+
+                    <button type="button">
+                        <i class="fa-solid fa-share"></i>
+                        Compartilhar
+                    </button>
+
+                </div>
+
+                <div class="post-status">
+                    <i class="fa-solid fa-circle-check"></i>
+                    Conteúdo autoral declarado pelo artista.
+                </div>
+
+            </article>
+
+
+            <!-- PUBLICAÇÃO 3 -->
+
+            <article class="post-card">
+
+                <div class="post-header">
+
+                    <div class="artist-avatar avatar-three">
+                        S
+                    </div>
+
+                    <div class="post-author">
+                        <strong>Sofia Almeida</strong>
+                        <span>@sofiasketch · ontem</span>
+                    </div>
+
+                    <button class="more-button"
+                    aria-label="Mais opções">
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </button>
+
+                </div>
+
+                <p class="post-description">
+                    Alguns esboços do meu sketchbook.
+                    Adoro experimentar diferentes estilos de desenho!
+                </p>
+
+                <img
+                    src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=900"
+                    alt="Estudos e materiais de desenho"
+                    class="post-image">
+
+                <div class="post-tags">
+                    <a href="explore.html#traditional-art">#TraditionalArt</a>
+                    <a href="explore.html#traditional-art">#Sketchbook</a>
+                    <a href="explore.html#traditional-art">#Drawing</a>
+                </div>
+
+                <div class="post-actions">
+
+                    <button type="button">
+                        <i class="fa-regular fa-heart"></i>
+                        Curtir
+                    </button>
+
+                    <button type="button">
+                        <i class="fa-regular fa-comment"></i>
+                        Comentar
+                    </button>
+
+                    <button type="button">
+                        <i class="fa-solid fa-share"></i>
+                        Compartilhar
+                    </button>
+
+                </div>
+
+                <div class="post-status">
+                    <i class="fa-solid fa-circle-check"></i>
+                    Conteúdo autoral declarado pelo artista.
+                </div>
+
+            </article>
+
+        </main>
+
+
+        <!-- PAINEL DIREITO -->
+
+        <aside class="right-panel">
+
+            <!-- TAGS POPULARES -->
+
+            <section class="panel-section" id="trending">
+
+                <div class="panel-heading">
+                    <h2>Trending tags</h2>
+                    <a href="explore.html">Ver todas</a>
+                </div>
+
+                <a href="explore.html#fanart" class="tag-item">
+                    <div>
+                        <strong>#OnePiece</strong>
+                        <span>Anime & Manga</span>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+                <a href="explore.html#digital-art" class="tag-item">
+                    <div>
+                        <strong>#DigitalArt</strong>
+                        <span>Digital illustration</span>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+                <a href="explore.html#original-characters" class="tag-item">
+                    <div>
+                        <strong>#OriginalCharacter</strong>
+                        <span>Character design</span>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+                <a href="explore.html#fanart" class="tag-item">
+                    <div>
+                        <strong>#Fanart</strong>
+                        <span>Fandom community</span>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+            </section>
+
+
+            <!-- ARTISTAS -->
+
+            <section class="panel-section" id="artists">
+
+                <div class="panel-heading">
+                    <h2>Artists to discover</h2>
+                </div>
+
+                <div class="artist-suggestion">
+
+                    <div class="artist-avatar avatar-four">
+                        J
+                    </div>
+
+                    <div class="suggestion-info">
+                        <strong>Julia Mendes</strong>
+                        <span>Illustrator</span>
+                    </div>
+
+                    <button type="button" class="follow-button">
+                        +
+                    </button>
+
+                </div>
+
+                <div class="artist-suggestion">
+
+                    <div class="artist-avatar avatar-five">
+                        R
+                    </div>
+
+                    <div class="suggestion-info">
+                        <strong>Rafael Lima</strong>
+                        <span>Digital Artist</span>
+                    </div>
+
+                    <button type="button" class="follow-button">
+                        +
+                    </button>
+
+                </div>
+
+                <div class="artist-suggestion">
+
+                    <div class="artist-avatar avatar-six">
+                        B
+                    </div>
+
+                    <div class="suggestion-info">
+                        <strong>Beatriz Souza</strong>
+                        <span>Character Designer</span>
+                    </div>
+
+                    <button type="button" class="follow-button">
+                        +
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- PORTFÓLIO -->
+
+            <section class="portfolio-promo" id="portfolio">
+
+                <i class="fa-solid fa-palette"></i>
+
+                <h3>Your art deserves a space.</h3>
+
+                <p>
+                    Organize suas criações e apresente
+                    seu trabalho em um portfólio.
+                </p>
+
+                <a href="portfolio.html">
+                    Explore portfolios →
+                </a>
+
+            </section>
+
+
+            <!-- RODAPÉ -->
+
+            <footer class="panel-footer">
+
+                <a href="explore.html">Sobre</a>
+                <a href="explore.html">Diretrizes</a>
+                <a href="explore.html">Privacidade</a>
+
+                <p>© 2026 ArtSpace Community</p>
+
+            </footer>
+
+        </aside>
+
+    </div>
+
+</body>
+</html>
