@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -6,13 +5,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>ArtSpace | Community</title>
+    <title>Início | ArtSpace</title>
 
     <link rel="stylesheet" href="style.css">
 
     <!-- Ícones -->
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
 
 </head>
 
@@ -32,7 +31,7 @@
 
             <nav class="main-menu">
 
-                <a href="feed.html" class="menu-item active">
+                <a href="feed.html" class="menu-item active" aria-current="page">
                     <i class="fa-solid fa-house"></i>
                     Início
                 </a>
@@ -94,7 +93,7 @@
 
                 <div>
                     <span class="header-subtitle">
-                        QUARTA-FEIRA, 09 DE DEZEMBRO
+                        QUINTA-FEIRA, 10 DE DEZEMBRO
                     </span>
 
                     <h1>Explore your creativity.</h1>
@@ -102,18 +101,15 @@
 
                 <div class="header-actions">
 
-                    <a href="explore.html" class="header-icon"
-                    aria-label="Explorar tags">
+                    <a href="explore.html" class="header-icon" aria-label="Explorar tags">
                         <i class="fa-solid fa-magnifying-glass"></i>
                     </a>
 
-                    <a href="#artists" class="header-icon"
-                    aria-label="Artistas">
+                    <button type="button" class="header-icon notification-icon" aria-label="Notificações: 3 novas">
                         <i class="fa-regular fa-bell"></i>
-                    </a>
-
+                        <span class="notification-badge">3</span>
+                    </button>
                 </div>
-
             </header>
 
 
@@ -125,17 +121,13 @@
                     A
                 </div>
 
-                <div class="create-post-content">
+                <form class="create-post-content">
 
                     <label for="post-text">
                         Compartilhe algo com a comunidade...
                     </label>
 
-                    <textarea
-                        id="post-text"
-                        placeholder="O que você está criando hoje?"
-                        rows="2">
-                    </textarea>
+                    <textarea id="post-text" placeholder="O que você está criando hoje?" rows="2"></textarea>
 
                     <div class="create-post-footer">
 
@@ -153,14 +145,23 @@
 
                         </div>
 
-                        <button type="button" class="publish-button">
-                            Publicar
-                            <i class="fa-solid fa-arrow-right"></i>
-                        </button>
+                        <div class="post-buttons">
+
+                            <button type="reset" class="cancel-button">
+                                Cancelar
+                            </button>
+
+                            <button type="button" class="publish-button">
+                                Publicar
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+
+                        </div>
 
                     </div>
 
-                </div>
+
+                </form>
 
             </section>
 
@@ -169,7 +170,7 @@
 
             <section class="feed-filters" id="explore">
 
-                <a href="#" class="filter active">Para você</a>
+                <a href="feed.html" class="filter active" aria-current="page">Para você</a>
                 <a href="explore.html#digital-art" class="filter">Digital Art</a>
                 <a href="explore.html#fanart" class="filter">Fanart</a>
                 <a href="explore.html#traditional-art" class="filter">Traditional Art</a>
@@ -190,11 +191,11 @@
 
                     <div class="post-author">
                         <strong>Marina Costa</strong>
-                        <span>@maridraws · há 2 horas</span>
+                        <span>@maridraws · <time datetime="2026-12-10T10:30" title="10/12/2026 às 10:30">há 2
+                                horas</time></span>
                     </div>
 
-                    <button class="more-button"
-                    aria-label="Mais opções">
+                    <button type="button" class="more-button" aria-label="Mais opções">
                         <i class="fa-solid fa-ellipsis"></i>
                     </button>
 
@@ -206,10 +207,7 @@
                     e nos pequenos detalhes. Espero que gostem!
                 </p>
 
-                <img
-                    src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=900"
-                    alt="Obra de arte em uma galeria"
-                    class="post-image">
+                <img src="imagens/feed1.jpg" alt="Obra de arte em uma galeria" class="post-image">
 
                 <div class="post-tags">
                     <a href="explore.html#digital-art">#DigitalArt</a>
@@ -217,22 +215,75 @@
                     <a href="explore.html#original-characters">#OriginalArt</a>
                 </div>
 
+                <input type="checkbox" id="comentar-1" class="comment-check">
+
+                <input type="checkbox" id="enviado-1" class="sent-check" checked>
+                <input type="radio" name="ed-1" id="ed-view-1" class="ed-view" checked>
+                <input type="radio" name="ed-1" id="ed-saved-1" class="ed-saved">
+                <input type="radio" name="ed-1" id="ed-edit-1" class="ed-edit">
+
                 <div class="post-actions">
 
-                    <button type="button">
+                    <label class="like-toggle" title="Clique novamente para desfazer a curtida">
+                        <input type="checkbox" aria-label="Curtir publicação">
                         <i class="fa-regular fa-heart"></i>
-                        Curtir
-                    </button>
+                        <span class="like-text"></span>
+                    </label>
 
-                    <button type="button">
+                    <label for="comentar-1" class="comment-toggle" title="Abrir ou fechar a caixa de comentário">
                         <i class="fa-regular fa-comment"></i>
                         Comentar
-                    </button>
+                    </label>
 
                     <button type="button">
                         <i class="fa-solid fa-share"></i>
                         Compartilhar
                     </button>
+
+                </div>
+
+                <form class="comment-form">
+
+                    <div class="post-user-avatar">A</div>
+
+                    <div class="comment-form-content">
+                        <textarea rows="2"
+                            aria-label="Escrever comentário">Ficou incrível! As cores estão lindas.</textarea>
+
+                        <div class="post-buttons">
+                            <label for="comentar-1" class="cancel-button">Cancelar</label>
+                            <label for="enviado-1" class="publish-button">Enviar</label>
+                        </div>
+                    </div>
+
+                </form>
+
+                <div class="comment my-comment">
+
+                    <div class="post-user-avatar">A</div>
+
+                    <div class="comment-body">
+                        <strong>Você</strong>
+                        <time datetime="2026-12-10T11:05" title="10/12/2026 às 11:05">há 1 hora</time>
+                        <span class="edited-tag">(editado)</span>
+
+                        <p class="c-view">Ficou incrível! As cores estão lindas.</p>
+                        <p class="c-saved">Ficou incrível! As cores e os detalhes estão lindos.</p>
+
+                        <form class="c-edit">
+                            <textarea rows="2"
+                                aria-label="Editar comentário">Ficou incrível! As cores e os detalhes estão lindos.</textarea>
+                            <div class="post-buttons">
+                                <label for="ed-view-1" class="cancel-button">Cancelar</label>
+                                <label for="ed-saved-1" class="publish-button">Salvar</label>
+                            </div>
+                        </form>
+
+                        <div class="c-actions">
+                            <label for="ed-edit-1" class="c-link">Editar</label>
+                            <label for="enviado-1" class="c-link">Excluir</label>
+                        </div>
+                    </div>
 
                 </div>
 
@@ -256,11 +307,11 @@
 
                     <div class="post-author">
                         <strong>Lucas Ferreira</strong>
-                        <span>@lucas.arts · há 5 horas</span>
+                        <span>@lucas.arts · <time datetime="2026-12-10T07:15" title="10/12/2026 às 07:15">há 5
+                                horas</time></span>
                     </div>
 
-                    <button class="more-button"
-                    aria-label="Mais opções">
+                    <button type="button" class="more-button" aria-label="Mais opções">
                         <i class="fa-solid fa-ellipsis"></i>
                     </button>
 
@@ -271,10 +322,7 @@
                     desenvolvendo para meu próximo projeto.
                 </p>
 
-                <img
-                    src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=900"
-                    alt="Materiais e estudos artísticos"
-                    class="post-image">
+                <img src="imagens/feed2.jpg" alt="Materiais e estudos artísticos" class="post-image">
 
                 <div class="post-tags">
                     <a href="explore.html#original-characters">#CharacterDesign</a>
@@ -282,22 +330,87 @@
                     <a href="explore.html#traditional-art">#ArtStudy</a>
                 </div>
 
+                <input type="checkbox" id="comentar-2" class="comment-check">
+
+                <input type="checkbox" id="enviado-2" class="sent-check">
+                <input type="radio" name="ed-2" id="ed-view-2" class="ed-view" checked>
+                <input type="radio" name="ed-2" id="ed-saved-2" class="ed-saved">
+                <input type="radio" name="ed-2" id="ed-edit-2" class="ed-edit">
+
                 <div class="post-actions">
 
-                    <button type="button">
+                    <label class="like-toggle" title="Clique novamente para desfazer a curtida">
+                        <input type="checkbox" aria-label="Curtir publicação">
                         <i class="fa-regular fa-heart"></i>
-                        Curtir
-                    </button>
+                        <span class="like-text"></span>
+                    </label>
 
-                    <button type="button">
+                    <label for="comentar-2" class="comment-toggle" title="Abrir ou fechar a caixa de comentário">
                         <i class="fa-regular fa-comment"></i>
                         Comentar
-                    </button>
+                    </label>
 
                     <button type="button">
                         <i class="fa-solid fa-share"></i>
                         Compartilhar
                     </button>
+
+                </div>
+
+                <form class="comment-form">
+
+                    <div class="post-user-avatar">A</div>
+
+                    <div class="comment-form-content">
+                        <textarea rows="2"
+                            aria-label="Escrever comentário">Que estudo interessante! Quero ver o projeto pronto.</textarea>
+
+                        <div class="post-buttons">
+                            <label for="comentar-2" class="cancel-button">Cancelar</label>
+                            <label for="enviado-2" class="publish-button">Enviar</label>
+                        </div>
+                    </div>
+
+                </form>
+
+                <div class="comment my-comment">
+
+                    <div class="post-user-avatar">A</div>
+
+                    <div class="comment-body">
+                        <strong>Você</strong>
+                        <time datetime="2026-12-10T12:29" title="10/12/2026 às 12:29">agora mesmo</time>
+                        <span class="edited-tag">(editado)</span>
+
+                        <p class="c-view">Que estudo interessante! Quero ver o projeto pronto.</p>
+                        <p class="c-saved">Que estudo interessante! Quero ver o projeto pronto, parabéns!</p>
+
+                        <form class="c-edit">
+                            <textarea rows="2"
+                                aria-label="Editar comentário">Que estudo interessante! Quero ver o projeto pronto, parabéns!</textarea>
+                            <div class="post-buttons">
+                                <label for="ed-view-2" class="cancel-button">Cancelar</label>
+                                <label for="ed-saved-2" class="publish-button">Salvar</label>
+                            </div>
+                        </form>
+
+                        <div class="c-actions">
+                            <label for="ed-edit-2" class="c-link">Editar</label>
+                            <label for="enviado-2" class="c-link">Excluir</label>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="comment">
+
+                    <div class="artist-avatar avatar-one">M</div>
+
+                    <div class="comment-body">
+                        <strong>Marina Costa</strong>
+                        <time datetime="2026-12-10T08:20" title="10/12/2026 às 08:20">há 4 horas</time>
+                        <p>Adorei esse estudo! Quero ver o resultado final.</p>
+                    </div>
 
                 </div>
 
@@ -321,11 +434,11 @@
 
                     <div class="post-author">
                         <strong>Sofia Almeida</strong>
-                        <span>@sofiasketch · ontem</span>
+                        <span>@sofiasketch · <time datetime="2026-12-09T19:40"
+                                title="09/12/2026 às 19:40">ontem</time></span>
                     </div>
 
-                    <button class="more-button"
-                    aria-label="Mais opções">
+                    <button type="button" class="more-button" aria-label="Mais opções">
                         <i class="fa-solid fa-ellipsis"></i>
                     </button>
 
@@ -336,10 +449,7 @@
                     Adoro experimentar diferentes estilos de desenho!
                 </p>
 
-                <img
-                    src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=900"
-                    alt="Estudos e materiais de desenho"
-                    class="post-image">
+                <img src="imagens/feed3.jpg" alt="Estudos e materiais de desenho" class="post-image">
 
                 <div class="post-tags">
                     <a href="explore.html#traditional-art">#TraditionalArt</a>
@@ -347,22 +457,75 @@
                     <a href="explore.html#traditional-art">#Drawing</a>
                 </div>
 
+                <input type="checkbox" id="comentar-3" class="comment-check">
+
+                <input type="checkbox" id="enviado-3" class="sent-check">
+                <input type="radio" name="ed-3" id="ed-view-3" class="ed-view" checked>
+                <input type="radio" name="ed-3" id="ed-saved-3" class="ed-saved">
+                <input type="radio" name="ed-3" id="ed-edit-3" class="ed-edit">
+
                 <div class="post-actions">
 
-                    <button type="button">
+                    <label class="like-toggle" title="Clique novamente para desfazer a curtida">
+                        <input type="checkbox" aria-label="Curtir publicação">
                         <i class="fa-regular fa-heart"></i>
-                        Curtir
-                    </button>
+                        <span class="like-text"></span>
+                    </label>
 
-                    <button type="button">
+                    <label for="comentar-3" class="comment-toggle" title="Abrir ou fechar a caixa de comentário">
                         <i class="fa-regular fa-comment"></i>
                         Comentar
-                    </button>
+                    </label>
 
                     <button type="button">
                         <i class="fa-solid fa-share"></i>
                         Compartilhar
                     </button>
+
+                </div>
+
+                <form class="comment-form">
+
+                    <div class="post-user-avatar">A</div>
+
+                    <div class="comment-form-content">
+                        <textarea rows="2"
+                            aria-label="Escrever comentário">Adorei os traços, ficou muito expressivo!</textarea>
+
+                        <div class="post-buttons">
+                            <label for="comentar-3" class="cancel-button">Cancelar</label>
+                            <label for="enviado-3" class="publish-button">Enviar</label>
+                        </div>
+                    </div>
+
+                </form>
+
+                <div class="comment my-comment">
+
+                    <div class="post-user-avatar">A</div>
+
+                    <div class="comment-body">
+                        <strong>Você</strong>
+                        <time datetime="2026-12-10T12:29" title="10/12/2026 às 12:29">agora mesmo</time>
+                        <span class="edited-tag">(editado)</span>
+
+                        <p class="c-view">Adorei os traços, ficou muito expressivo!</p>
+                        <p class="c-saved">Adorei os traços, ficou muito expressivo e cheio de personalidade!</p>
+
+                        <form class="c-edit">
+                            <textarea rows="2"
+                                aria-label="Editar comentário">Adorei os traços, ficou muito expressivo e cheio de personalidade!</textarea>
+                            <div class="post-buttons">
+                                <label for="ed-view-3" class="cancel-button">Cancelar</label>
+                                <label for="ed-saved-3" class="publish-button">Salvar</label>
+                            </div>
+                        </form>
+
+                        <div class="c-actions">
+                            <label for="ed-edit-3" class="c-link">Editar</label>
+                            <label for="enviado-3" class="c-link">Excluir</label>
+                        </div>
+                    </div>
 
                 </div>
 
@@ -385,14 +548,14 @@
             <section class="panel-section" id="trending">
 
                 <div class="panel-heading">
-                    <h2>Trending tags</h2>
+                    <h2>Tags em alta</h2>
                     <a href="explore.html">Ver todas</a>
                 </div>
 
                 <a href="explore.html#fanart" class="tag-item">
                     <div>
                         <strong>#OnePiece</strong>
-                        <span>Anime & Manga</span>
+                        <span>Anime e mangá</span>
                     </div>
                     <i class="fa-solid fa-arrow-up-right-from-square"></i>
                 </a>
@@ -400,7 +563,7 @@
                 <a href="explore.html#digital-art" class="tag-item">
                     <div>
                         <strong>#DigitalArt</strong>
-                        <span>Digital illustration</span>
+                        <span>Ilustração digital</span>
                     </div>
                     <i class="fa-solid fa-arrow-up-right-from-square"></i>
                 </a>
@@ -408,7 +571,7 @@
                 <a href="explore.html#original-characters" class="tag-item">
                     <div>
                         <strong>#OriginalCharacter</strong>
-                        <span>Character design</span>
+                        <span>Design de personagens</span>
                     </div>
                     <i class="fa-solid fa-arrow-up-right-from-square"></i>
                 </a>
@@ -416,7 +579,7 @@
                 <a href="explore.html#fanart" class="tag-item">
                     <div>
                         <strong>#Fanart</strong>
-                        <span>Fandom community</span>
+                        <span>Comunidade de fãs</span>
                     </div>
                     <i class="fa-solid fa-arrow-up-right-from-square"></i>
                 </a>
@@ -429,7 +592,7 @@
             <section class="panel-section" id="artists">
 
                 <div class="panel-heading">
-                    <h2>Artists to discover</h2>
+                    <h2>Artistas para conhecer</h2>
                 </div>
 
                 <div class="artist-suggestion">
@@ -440,12 +603,13 @@
 
                     <div class="suggestion-info">
                         <strong>Julia Mendes</strong>
-                        <span>Illustrator</span>
+                        <span>Ilustradora</span>
                     </div>
 
-                    <button type="button" class="follow-button">
-                        +
-                    </button>
+                    <label class="follow-toggle">
+                        <input type="checkbox" aria-label="Seguir artista">
+                        <span class="follow-text"></span>
+                    </label>
 
                 </div>
 
@@ -457,12 +621,13 @@
 
                     <div class="suggestion-info">
                         <strong>Rafael Lima</strong>
-                        <span>Digital Artist</span>
+                        <span>Artista digital</span>
                     </div>
 
-                    <button type="button" class="follow-button">
-                        +
-                    </button>
+                    <label class="follow-toggle">
+                        <input type="checkbox" aria-label="Seguir artista">
+                        <span class="follow-text"></span>
+                    </label>
 
                 </div>
 
@@ -474,12 +639,13 @@
 
                     <div class="suggestion-info">
                         <strong>Beatriz Souza</strong>
-                        <span>Character Designer</span>
+                        <span>Designer de personagens</span>
                     </div>
 
-                    <button type="button" class="follow-button">
-                        +
-                    </button>
+                    <label class="follow-toggle">
+                        <input type="checkbox" aria-label="Seguir artista">
+                        <span class="follow-text"></span>
+                    </label>
 
                 </div>
 
@@ -492,7 +658,7 @@
 
                 <i class="fa-solid fa-palette"></i>
 
-                <h3>Your art deserves a space.</h3>
+                <h3>Sua arte merece um espaço.</h3>
 
                 <p>
                     Organize suas criações e apresente
@@ -500,7 +666,7 @@
                 </p>
 
                 <a href="portfolio.html">
-                    Explore portfolios →
+                    Explorar portfólios →
                 </a>
 
             </section>
@@ -511,8 +677,7 @@
             <footer class="panel-footer">
 
                 <a href="explore.html">Sobre</a>
-                <a href="explore.html">Diretrizes</a>
-                <a href="explore.html">Privacidade</a>
+                <a href="explore.html#diretrizes">Diretrizes</a>
 
                 <p>© 2026 ArtSpace Community</p>
 
@@ -523,4 +688,5 @@
     </div>
 
 </body>
+
 </html>

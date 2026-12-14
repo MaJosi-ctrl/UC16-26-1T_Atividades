@@ -1,0 +1,9 @@
+Coloque aqui as imagens do projeto com estes nomes (ou altere o nome/extensão no código):
+
+login.jpg   -> fundo da página de login (style.css)
+feed1.jpg   -> primeira publicação do feed (feed.html)
+feed2.jpg   -> segunda publicação do feed
+feed3.jpg   -> terceira publicação do feed
+post1.jpg   -> primeira obra do portfólio (portfolio.html)
+post2.jpg   -> segunda obra do portfólio
+post3.jpg   -> terceira obra do portfólio

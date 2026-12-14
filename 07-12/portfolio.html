@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -6,12 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>ArtSpace | Artist Portfolio</title>
+    <title>Portfólio | ArtSpace</title>
 
     <link rel="stylesheet" href="style.css">
 
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
 </head>
 
@@ -28,12 +26,17 @@
         <nav class="portfolio-nav">
             <a href="feed.html">
                 <i class="fa-solid fa-house"></i>
-                Feed
+                Início
             </a>
 
-            <a href="feed.html#explore">
+            <a href="explore.html">
                 <i class="fa-solid fa-compass"></i>
                 Explorar
+            </a>
+
+            <a href="portfolio.html" class="active" aria-current="page">
+                <i class="fa-solid fa-images"></i>
+                Portfólio
             </a>
 
             <a href="index.html">
@@ -51,7 +54,8 @@
 
         <section class="artist-profile">
 
-            <div class="artist-cover"></div>
+            <div class="artist-cover">
+            </div>
 
             <div class="artist-profile-content">
 
@@ -75,9 +79,9 @@
                             </span>
                         </div>
 
-                        <a href="feed.html" class="portfolio-follow">
+                        <a href="feed.html" class="portfolio-back">
                             <i class="fa-solid fa-arrow-left"></i>
-                            Voltar ao feed
+                            Voltar ao início
                         </a>
 
                     </div>
@@ -104,9 +108,9 @@
                     </div>
 
                     <div class="artist-tags">
-                        <a href="feed.html#trending">#DigitalArt</a>
-                        <a href="feed.html#trending">#Illustration</a>
-                        <a href="feed.html#trending">#OriginalCharacter</a>
+                        <a href="explore.html#digital-art">#DigitalArt</a>
+                        <a href="explore.html#digital-art">#Illustration</a>
+                        <a href="explore.html#original-characters">#OriginalCharacter</a>
                     </div>
 
                 </div>
@@ -119,6 +123,11 @@
         <!-- PORTFÓLIO -->
 
         <section class="portfolio-gallery" id="gallery">
+
+            <!-- Alvos dos filtros (CSS :target, sem JavaScript) -->
+            <span class="filter-target" id="f-digital"></span>
+            <span class="filter-target" id="f-characters"></span>
+            <span class="filter-target" id="f-sketches"></span>
 
             <div class="gallery-heading">
 
@@ -145,19 +154,19 @@
 
             <div class="gallery-filters">
 
-                <a href="#gallery" class="gallery-filter active">
+                <a href="#gallery" class="gallery-filter filter-all">
                     Todos
                 </a>
 
-                <a href="#digital" class="gallery-filter">
+                <a href="#f-digital" class="gallery-filter">
                     Digital Art
                 </a>
 
-                <a href="#characters" class="gallery-filter">
+                <a href="#f-characters" class="gallery-filter">
                     Character Design
                 </a>
 
-                <a href="#sketches" class="gallery-filter">
+                <a href="#f-sketches" class="gallery-filter">
                     Sketches
                 </a>
 
@@ -166,13 +175,11 @@
 
             <!-- GALERIA -->
 
-            <div class="artwork-grid" id="digital">
+            <div class="artwork-grid">
 
-                <article class="artwork-card">
+                <article class="artwork-card cat-digital">
 
-                    <img
-                        src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=900"
-                        alt="Obra artística em uma galeria">
+                    <img src="imagens/post1.jpg" alt="Obra artística em uma galeria">
 
                     <div class="artwork-info">
 
@@ -181,18 +188,19 @@
                             <span>Digital Illustration</span>
                         </div>
 
-                        <i class="fa-regular fa-heart"></i>
+                        <label class="heart-toggle" title="Curtir ou desfazer a curtida">
+                            <input type="checkbox" aria-label="Curtir obra">
+                            <i class="fa-regular fa-heart"></i>
+                        </label>
 
                     </div>
 
                 </article>
 
 
-                <article class="artwork-card" id="characters">
+                <article class="artwork-card cat-characters">
 
-                    <img
-                        src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=900"
-                        alt="Estudo artístico e materiais de desenho">
+                    <img src="imagens/post2.jpg" alt="Estudo artístico e materiais de desenho">
 
                     <div class="artwork-info">
 
@@ -201,18 +209,19 @@
                             <span>Character Design</span>
                         </div>
 
-                        <i class="fa-regular fa-heart"></i>
+                        <label class="heart-toggle" title="Curtir ou desfazer a curtida">
+                            <input type="checkbox" aria-label="Curtir obra">
+                            <i class="fa-regular fa-heart"></i>
+                        </label>
 
                     </div>
 
                 </article>
 
 
-                <article class="artwork-card" id="sketches">
+                <article class="artwork-card cat-sketches">
 
-                    <img
-                        src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=900"
-                        alt="Materiais e estudos de arte">
+                    <img src="imagens/post3.jpg" alt="Materiais e estudos de arte">
 
                     <div class="artwork-info">
 
@@ -221,7 +230,10 @@
                             <span>Traditional Art</span>
                         </div>
 
-                        <i class="fa-regular fa-heart"></i>
+                        <label class="heart-toggle" title="Curtir ou desfazer a curtida">
+                            <input type="checkbox" aria-label="Curtir obra">
+                            <i class="fa-regular fa-heart"></i>
+                        </label>
 
                     </div>
 
@@ -241,4 +253,5 @@
     </main>
 
 </body>
+
 </html>

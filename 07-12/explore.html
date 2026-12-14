@@ -1,17 +1,12 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Explorar | ArtSpace</title>
 
     <link rel="stylesheet" href="style.css">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 
@@ -21,12 +16,11 @@
         <a href="feed.html" class="logo">ArtSpace<span>.</span></a>
 
         <nav>
-            <a href="feed.html">Início</a>
-            <a href="explore.html" class="active">Explorar</a>
-            <a href="portfolio.html">Portfólio</a>
+            <a href="feed.html"><i class="fa-solid fa-house"></i> Início</a>
+            <a href="explore.html" class="active" aria-current="page"><i class="fa-solid fa-compass"></i> Explorar</a>
+            <a href="portfolio.html"><i class="fa-solid fa-images"></i> Portfólio</a>
+            <a href="index.html"><i class="fa-solid fa-right-from-bracket"></i> Sair</a>
         </nav>
-
-        <a href="index.html" class="logout-link">Sair</a>
     </header>
 
     <main class="explore-container">
@@ -41,7 +35,8 @@
 
             <div class="explore-search">
                 <i class="fa-solid fa-magnifying-glass"></i>
-                <input type="text" placeholder="Busque artistas, estilos ou hashtags...">
+                <input type="search" aria-label="Buscar artistas, estilos ou hashtags"
+                    placeholder="Busque artistas, estilos ou hashtags...">
             </div>
         </section>
 
@@ -82,7 +77,7 @@
             </div>
         </section>
 
-        <section class="explore-section">
+        <section class="explore-section" id="hashtag-list">
             <div class="section-heading">
                 <div>
                     <span class="section-label">O QUE ESTÁ EM ALTA</span>
@@ -100,7 +95,7 @@
             </div>
         </section>
 
-        <section class="explore-section">
+        <section class="explore-section" id="communities">
             <div class="section-heading">
                 <div>
                     <span class="section-label">INSPIRAÇÃO PARA VOCÊ</span>
@@ -157,12 +152,24 @@
             </div>
         </section>
 
+        <section class="community-message" id="diretrizes">
+            <i class="fa-solid fa-palette"></i>
+            <h2>Made by humans, for humans.</h2>
+
+            <p>
+                O ArtSpace valoriza a criatividade e a expressão artística humana.
+                Aqui, celebramos trabalhos autorais e não permitimos imagens
+                produzidas por inteligência artificial generativa.
+            </p>
+        </section>
+
         <footer class="explore-footer">
-            <a href="feed.html">Voltar ao feed</a>
+            <a href="feed.html">Voltar ao início</a>
             <p>ArtSpace © 2026 — Where creativity finds its place.</p>
         </footer>
 
     </main>
 
 </body>
+
 </html>

@@ -1,83 +1,133 @@
-**Trabalho em duplas — A próxima rede social**
+# ArtSpace — Where creativity finds its place.
 
-*Contextualização*
+## 1. Análise do filme
 
-Após assistir ao filme A Rede Social, vocês deverão assumir o papel de desenvolvedores e designers responsáveis pela criação de uma nova rede social.
+**1. Por que o Facebook se tornou tão popular?**
 
-O desafio é desenvolver uma interface visualmente agradável, intuitiva e que desperte o interesse dos usuários, aplicando os conceitos de UX/UI estudados em aula.
+O Facebook se tornou popular porque facilitou a comunicação entre as pessoas. A plataforma permitia compartilhar fotos, conversar, conhecer pessoas e manter contato com amigos em um só lugar. Além disso, era fácil de utilizar e ajudava a conectar diferentes grupos.
 
-1. Análise do filme
-Respondam às seguintes perguntas:
+**2. Qual necessidade das pessoas a rede social atendia?**
 
-Por que o Facebook se tornou tão popular?
-Qual necessidade das pessoas a rede social atendia?
-O que faz uma pessoa querer continuar utilizando uma aplicação?
-O que vocês fariam de diferente se fossem os criadores do Facebook?
-Qual a importância da experiência do usuário para o sucesso de uma rede social?
-2. Planejamento
-Criem uma proposta de rede social, definindo:
+Atendia à necessidade de comunicação e interação social. As pessoas podiam manter contato com amigos e familiares, conhecer novas pessoas e compartilhar acontecimentos, mesmo estando longe umas das outras.
 
-Nome;
-Público-alvo;
-Objetivo;
-Principais funcionalidades;
-Diferencial em relação às redes sociais existentes;
-Paleta de cores.
-O público-alvo é de livre escolha da dupla. Vocês poderão criar uma rede social para gamers, músicos, estudantes, professores, leitores, atletas, artistas, profissionais de tecnologia, donos de animais ou qualquer outro público que desejarem.
+**3. O que faz uma pessoa querer continuar utilizando uma aplicação?**
 
-As características da interface deverão ser pensadas de acordo com as necessidades e os interesses do público escolhido.
+Uma pessoa continua utilizando uma aplicação quando ela é útil, fácil de entender, agradável e oferece recursos interessantes. Uma boa experiência, novidades e a possibilidade de interagir com outras pessoas também ajudam a manter o interesse.
 
-3. Desenvolvimento
-Utilizando HTML e CSS, desenvolvam duas páginas:
+**4. O que vocês fariam de diferente se fossem os criadores do Facebook?**
 
-Página de login
-Nome e identidade visual da rede social;
-Campos de e-mail e senha;
-Botão de entrar.
-Página principal (feed)
-Menu de navegação;
-Informações do usuário;
-Campo para criar uma publicação;
-Pelo menos três exemplos de publicações;
-Elementos de interação, como curtir e comentar.
-As páginas deverão estar conectadas por links.
+Criaríamos uma plataforma com mais controle sobre a privacidade, menos pressão por curtidas e maior liberdade para personalizar o conteúdo. Também daríamos mais espaço para comunidades com interesses específicos.
 
-Não será necessário utilizar JavaScript, banco de dados ou implementar funcionalidades reais. O foco do trabalho é a interface e a experiência do usuário.
+**5. Qual a importância da experiência do usuário para o sucesso de uma rede social?**
 
-4. Heurísticas de Nielsen
-Apliquem as duas heurísticas estudadas em aula:
+A experiência do usuário é importante porque influencia a vontade de continuar utilizando a plataforma. Uma interface organizada, bonita e fácil de entender facilita a navegação e torna a utilização mais agradável.
 
-1ª — Visibilidade do estado do sistema
-A interface deve manter o usuário informado sobre o que está acontecendo, permitindo que ele compreenda onde está e identifique o estado das informações apresentadas.
+---
 
-2ª — Correspondência entre o sistema e o mundo real
-A interface deve utilizar palavras, símbolos, imagens e elementos familiares ao público-alvo, facilitando sua compreensão e utilização.
+## 2. Planejamento da rede social
 
-A dupla deverá apresentar pelo menos dois exemplos de aplicação de cada heurística em sua rede social, justificando suas escolhas.
+**Nome:** ArtSpace.
 
-5. Apresentação
-Cada dupla deverá apresentar sua rede social para a turma, explicando:
+**Slogan:** Where creativity finds its place.
 
-Qual é a proposta da rede social;
-Quem é seu público-alvo;
-Quais são seus diferenciais;
-Por que escolheram determinados elementos visuais;
-Como aplicaram as duas heurísticas de Nielsen.
-Imaginem que vocês estão apresentando o projeto para possíveis investidores.
+**Público-alvo:**
 
-Ao final, respondam à seguinte pergunta:
+Artistas, ilustradores, designers, estudantes de arte e pessoas interessadas em desenho, pintura, ilustração e criação de personagens.
 
-Por que alguém escolheria utilizar a rede social de vocês em vez das que já existem?
+**Objetivo:**
 
-6. Entrega
-Respostas das questões sobre o filme;
-Planejamento da rede social;
-Arquivos HTML e CSS;
-Justificativas da aplicação das duas heurísticas.
-Critérios de avaliação
-Compreensão e análise do filme;
-Criatividade da proposta;
-Adequação da interface ao público-alvo;
-Organização e qualidade visual;
-Aplicação das duas heurísticas de Nielsen;
-Clareza da apresentação.
+Criar um espaço onde artistas possam compartilhar suas criações, apresentar seus trabalhos, trocar experiências e conhecer outras pessoas com interesses semelhantes.
+
+**Principais funcionalidades:**
+
+- Publicação de desenhos, pinturas e ilustrações.
+- Portfólios individuais para apresentar trabalhos.
+- Sistema de hashtags para encontrar temas, estilos e fandoms.
+- Curtidas e comentários nas publicações.
+- Possibilidade de acompanhar outros artistas.
+- Comunidades organizadas por interesses artísticos.
+- Espaço dedicado à valorização da arte feita por pessoas.
+
+**Diferencial:**
+
+O ArtSpace valoriza a criatividade e a autoria humana, propondo uma comunidade que não permite a publicação de imagens produzidas por inteligência artificial generativa. Além disso, oferece portfólios individuais e um sistema de hashtags que facilita encontrar artistas, estilos e fandoms específicos.
+
+**Paleta de cores:**
+
+- Roxo: #7652C8
+- Lilás: #BDA6ED
+- Fundo claro: #F5F1FA
+- Texto escuro: #292333
+- Branco: #FFFFFF
+
+**Identidade visual:**
+
+A interface utiliza um estilo moderno, criativo e elegante. O roxo representa criatividade e personalidade, enquanto os tons claros deixam a navegação mais leve e organizada.
+
+
+---
+
+## 3. Desenvolvimento
+
+O projeto foi feito apenas com HTML e CSS (sem JavaScript, banco de dados ou servidor). Curtir, seguir, comentar, editar e os filtros do portfólio funcionam só com recursos do CSS (checkbox escondido, `:target` e `:has`). Os dados não são salvos: ao recarregar a página, voltam ao estado inicial.
+
+| Arquivo | Função |
+|---|---|
+| `index.html` | Página de login (identidade visual, e-mail, senha e botão de entrar) |
+| `feed.html` | Página principal: menu, informações do usuário, campo de publicação, três publicações e botões de curtir, comentar e compartilhar |
+| `explore.html` | Explorar categorias, hashtags e comunidades |
+| `portfolio.html` | Portfólio individual do artista |
+| `style.css` | Estilos de todas as páginas |
+| `imagens/` | Imagens locais: `login.jpg`, `feed1.jpg` a `feed3.jpg` (feed) e `post1.jpg` a `post3.jpg` (portfólio) |
+
+Todas as páginas estão conectadas por links (login → feed → explorar → portfólio → sair).
+
+---
+
+## 4. Heurísticas de Nielsen
+
+### 1ª — Visibilidade do estado do sistema
+
+**Exemplo 1 — Página atual destacada no menu.** O item ativo (Início, Explorar, Portfólio) e o filtro selecionado ficam em roxo e em negrito, com `aria-current="page"`. *Justificativa:* a pessoa sempre sabe em que parte da rede está.
+
+**Exemplo 2 — Notificações não lidas.** O sino mostra um contador vermelho com o número de notificações novas. *Justificativa:* informa que há novidades sem precisar abrir nada.
+
+**Exemplo 3 — Publicações curtidas x não curtidas.** "Curtir" vira "Curtido", com coração preenchido e cor diferente. O botão "+ Seguir" também vira "✓ Seguindo". *Justificativa:* a ação recebe resposta visível imediata (feito com CSS).
+
+**Exemplo 4 — Filtros do portfólio.** Ao escolher uma categoria, só os trabalhos dela aparecem e o filtro fica destacado. Os corações das obras também mudam de cor ao curtir.
+
+### 2ª — Correspondência entre o sistema e o mundo real
+
+**Exemplo 1 — Ícones familiares.** Coração (curtir), balão (comentar), lupa (buscar), sino (notificações), casa (início), bússola (explorar), imagens (portfólio). *Justificativa:* são símbolos conhecidos de outras redes e do dia a dia.
+
+**Exemplo 2 — Linguagem do público-alvo.** Termos como *portfólio*, *sketchbook*, *fanart*, *OC*, *hashtags* e *comunidades* fazem parte do universo de quem desenha. Os textos de uso estão em português.
+
+**Exemplo 3 — Datas e horários em formato conhecido.** O feed mostra "há 2 horas" e "ontem", e ao passar o mouse aparece a data completa no padrão brasileiro (ex.: 10/12/2026 às 10:30, relógio de 24 horas).
+
+**Exemplo 4 — Cabeçalho de data.** O feed exibe o dia da semana por extenso ("QUINTA-FEIRA, 10 DE DEZEMBRO"), como em uma agenda.
+
+### 3ª — Controle e liberdade do usuário
+
+**Exemplo 1 — Cancelar uma publicação.** O campo de criar publicação tem o botão "Cancelar", que limpa o texto antes de publicar. *Justificativa:* a pessoa pode desistir sem ficar presa à ação.
+
+**Exemplo 2 — Comentar, editar e excluir.** O botão "Comentar" abre a caixa de comentário (com "Cancelar" e "Enviar"). Depois de enviado, o comentário próprio mostra "Editar" (com "Salvar" e "Cancelar") e "Excluir". Ao salvar aparece a marca "(editado)". *Justificativa:* a pessoa pode desistir, corrigir ou apagar o que escreveu. Tudo é feito só com HTML e CSS (cada botão é um `label` ligado a um `checkbox` ou `radio` escondido), por isso o texto exibido é um exemplo fixo.
+
+**Exemplo 3 — Desfazer curtidas e seguir.** Clicar de novo em "Curtido" ou "Seguindo" desfaz a ação (há uma dica na curtida).
+
+**Exemplo 4 — Sair da conta.** O link "Sair" está disponível em todas as páginas.
+
+### 4ª — Consistência e padrões
+
+**Exemplo 1 — Mesmo cabeçalho e logo em todas as páginas.** O logo "ArtSpace." usa o mesmo roxo e a mesma fonte (Playfair Display) no login, feed, explorar e portfólio. As páginas Explorar e Portfólio têm a mesma altura, espaçamento, tamanho de fonte e ícones no menu.
+
+**Exemplo 2 — Mesmos nomes para as mesmas ações.** "Início", "Explorar", "Portfólio", "Sair" e "Voltar ao início" aparecem sempre com o mesmo nome e o mesmo ícone, sem alternar entre "Feed" e "Início".
+
+**Exemplo 3 — Botões padronizados.** Os botões principais (Entrar, Publicar, Salvar) são roxos e os secundários (Cancelar) têm contorno, com o mesmo arredondamento e a mesma fonte.
+
+**Exemplo 4 — Paleta, fontes e ícones únicos.** Todas as páginas usam as mesmas variáveis de cor, Playfair Display nos títulos, Poppins nos textos e ícones Font Awesome.
+
+---
+
+## 5. Por que escolher o ArtSpace?
+
+Porque é uma rede feita para artistas, e não uma rede genérica onde a arte se perde no meio de outros conteúdos. No ArtSpace a arte feita por pessoas é protegida, não há imagens de IA generativa, cada artista tem seu próprio portfólio e as hashtags e comunidades ajudam a encontrar estilos e fandoms específicos. Também há menos pressão por curtidas e mais espaço para mostrar processo criativo e trocar experiências.
